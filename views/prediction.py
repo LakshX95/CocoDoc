@@ -10,7 +10,7 @@ import gdown
 import os
 
 # Load the model
-model_path = "trained_model/cocodoc_model.keras"  # Ensure the model path is correct
+model_path = "cocodoc_model.keras"  # Ensure the model path is correct
 model = tf.keras.models.load_model(model_path)
 
 # Google Drive file ID and link (use the ID from your Google Drive shareable link)
